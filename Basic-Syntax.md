@@ -75,4 +75,4 @@ in
 sum(3)(5)
 ```
 
-Although a little bit verbose, but we can get the idea of how do we define higher-order functions.
+Although a little bit verbose, we can get the idea of how do we define higher-order functions.
